@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Levels of Classification</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Tooltip container */
+    .tooltip {
+      position: relative;
+      display: inline-block;
+      cursor: pointer;
+      font-weight: bold;
+      color: #2c7be5;
+    }
+
+    /* Tooltip text */
+    .tooltip .tooltiptext {
+      visibility: hidden;
+      width: 250px;
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 8px;
+      border-radius: 6px;
+      position: absolute;
+      z-index: 1;
+      bottom: 125%; /* position above */
+      left: 50%;
+      margin-left: -125px;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    /* Arrow under tooltip */
+    .tooltip .tooltiptext::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      margin-left: -5px;
+      border-width: 5px;
+      border-style: solid;
+      border-color: #333 transparent transparent transparent;
+    }
+
+    /* Show tooltip on hover */
+    .tooltip:hover .tooltiptext {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 15px 0;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📊 Levels of Classification</h1>
+  </header>
+
+  <div class="container">
+    <section>
+      <ul>
+        <li class="tooltip">Kingdom
+          <span class="tooltiptext">Largest category, includes all organisms with basic similarities.</span>
+        </li>
+        <li class="tooltip">Phylum
+          <span class="tooltiptext">Groups organisms based on major body plans (e.g., Chordata).</span>
+        </li>
+        <li class="tooltip">Class
+          <span class="tooltiptext">Further divides phylum (e.g., Mammalia in Chordata).</span>
+        </li>
+        <li class="tooltip">Order
+          <span class="tooltiptext">Groups related families (e.g., Carnivora).</span>
+        </li>
+        <li class="tooltip">Family
+          <span class="tooltiptext">Groups related genera (e.g., Felidae – cats).</span>
+        </li>
+        <li class="tooltip">Genus
+          <span class="tooltiptext">Group of closely related species (e.g., Panthera).</span>
+        </li>
+        <li class="tooltip">Species
+          <span class="tooltiptext">Smallest unit; group of organisms that can interbreed (e.g., Homo sapiens).</span>
+        </li>
+      </ul>
+    </section>
+    <nav>
+      <a href="index.html">🏠 Back to Home</a>
+    </nav>
+  </div>
+
+  <footer>
+    <p>🚀 Abdul Hadi</p>
+  </footer>
+</body>
+</html>

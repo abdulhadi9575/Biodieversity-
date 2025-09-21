@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Five Kingdoms</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .kingdoms {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f9fbff;
+      border: 2px solid #2c7be5;
+      border-radius: 15px;
+      padding: 18px;
+      text-align: center;
+      font-weight: bold;
+      transition: 0.3s;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .card:hover {
+      background: #2c7be5;
+      color: white;
+      transform: scale(1.08);
+    }
+
+    /* Tooltip text */
+    .card .tooltiptext {
+      visibility: hidden;
+      width: 230px;
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 8px;
+      border-radius: 6px;
+      position: absolute;
+      z-index: 1;
+      bottom: 120%;
+      left: 50%;
+      margin-left: -115px;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    /* Tooltip arrow */
+    .card .tooltiptext::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      margin-left: -5px;
+      border-width: 5px;
+      border-style: solid;
+      border-color: #333 transparent transparent transparent;
+    }
+
+    /* Show tooltip on hover */
+    .card:hover .tooltiptext {
+      visibility: visible;
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌍 The Five Kingdoms</h1>
+  </header>
+
+  <div class="container">
+    <section>
+      <div class="kingdoms">
+        <div class="card">Monera
+  <span class="tooltiptext">Tiny living things without a nucleus. Example: bacteria.</span>
+</div>
+<div class="card">Protista
+  <span class="tooltiptext">Mostly one-celled organisms. Example: Amoeba, algae.</span>
+</div>
+<div class="card">Fungi
+  <span class="tooltiptext">They live on other things for food. Example: mushroom, bread mold.</span>
+</div>
+<div class="card">Plantae
+  <span class="tooltiptext">Green plants that make their own food. Example: trees, grass, flowers.</span>
+</div>
+<div class="card">Animalia
+  <span class="tooltiptext">All animals that eat plants or other animals. Example: humans, dogs, birds.</span>
+</div>
+
+      </div>
+    </section>
+    <nav>
+      <a href="index.html">🏠 Back to Home</a>
+    </nav>
+  </div>
+
+  <footer>
+    <p>🚀 Abdul Hadi</p>
+  </footer>
+</body>
+</html>
